@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="sampleindex.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BAPA at DARA - Authentic Filipino Cuisine</title>
+</head>
+<body>
+   <!-- <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    color: #1e3932;
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(30, 57, 50, 0.95);
+    padding: 20px 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            list-style: none;
+            
+        }
+        .logo{
+            height: 70px;
+            width: 70px;
+            margin-right: 20px;
+            cursor: pointer;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.1em;
+            transition: color 0.3s;
+            cursor: pointer;
+        }
+
+        nav a:hover {
+            color: #00704a;
+        }
+        
+        nav li {
+            cursor: pointer;
+            margin-top: 25px;
+        }
+
+        .landing {
+            height: 100vh;
+            background: linear-gradient(135deg, #00704a 0%, #1e3932 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .slideshow {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+        }
+
+        .slide {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            animation: slide 15s infinite;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .slide:nth-child(1) {
+            background-image: url(food1.jpg);
+            animation-delay: 0s;
+        }
+
+        .slide:nth-child(2) {
+            background-image: url(food2.jpg);
+            animation-delay: 5s;
+        }
+
+        .slide:nth-child(3) {
+            background-image: url(food3.jpg);
+            animation-delay: 10s;
+        }
+        .slide:nth-child(4){
+            background-image: url(food4.jpg);
+            animation-delay: 15s;
+        }
+
+        @keyframes slide {
+            0% { opacity: 0; }
+            10% { opacity: 0.6; }
+            33% { opacity: 0.6; }
+            43% { opacity: 0; }
+            100% { opacity: 0; }
+        }
+
+        .landing-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 112, 74, 0.7);
+            z-index: 2;
+        }
+
+        .landing-content {
+            position: relative;
+            z-index: 3;
+        }
+
+        .landing-content h1 {
+            font-size: 4em;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .landing-content p {
+            font-size: 1.5em;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+
+        .cta-button {
+            background: white;
+            color: #00704a;
+            padding: 15px 40px;
+            text-decoration: none;
+            border-radius: 30px;
+            font-size: 1.2em;
+            font-weight: bold;
+            transition: transform 0.3s;
+            display: inline-block;
+        }
+
+        .cta-button:hover {
+            transform: scale(1.1);
+        }
+
+        .about {
+            padding: 100px 20px;
+            background: #f7f7f7;
+            text-align: center;
+        }
+
+        .about h2 {
+            color: #00704a;
+            font-size: 2.5em;
+            margin-bottom: 20px;
+        }
+
+        .about p {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 1.2em;
+            line-height: 1.8;
+            color: #666;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        section {
+            background: white;
+            margin: 30px 0;
+            padding: 80px 40px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        section h2 {
+            color: #00704a;
+            font-size: 2em;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #00704a;
+            padding-bottom: 10px;
+        }
+
+        .search-box {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .search-box input {
+            width: 100%;
+            max-width: 500px;
+            padding: 15px 20px;
+            border: 3px solid #00704a;
+            border-radius: 30px;
+            font-size: 1.1em;
+        }
+
+        .category-buttons {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .category-buttons button {
+            background: #00704a;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 25px;
+            font-size: 1.1em;
+            margin: 5px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .category-buttons button:hover {
+            background: #1e3932;
+        }
+
+        .menu-category h3 {
+            color: #00704a;
+            font-size: 1.8em;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #00704a;
+        }
+
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            margin: 20px 0;
+            padding: 15px;
+            background: #f9f9f9;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+
+        .menu-item:hover {
+            transform: translateX(10px);
+            background: #e8f5e9;
+        }
+
+        .menu-item h3 {
+            color: #1e3932;
+            font-size: 1.3em;
+        }
+
+        .menu-item p {
+            color: #666;
+            margin: 5px 0;
+        }
+
+        .price {
+            color: #00704a;
+            font-weight: bold;
+            font-size: 1.3em;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        input, textarea {
+            padding: 15px;
+            border: 2px solid #00704a;
+            border-radius: 8px;
+            font-size: 1em;
+        }
+
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: #1e3932;
+        }
+
+        button {
+            background: #00704a;
+            color: white;
+            padding: 15px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1em;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        button:hover {
+            background: #1e3932;
+        }
+
+        footer {
+            background: #1e3932;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        .category-buttons{
+            color: white;
+            text-decoration: none;
+            font-size: 1.1em;
+            cursor: pointer;
+        }
+        .sidebar{
+            position: fixed;
+            top: 0;
+            right: 0;
+            height: 100vh;
+            width: 250px;
+            z-index: 999;
+            background-color: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            box-shadow: -10px 0 10px rgba(0, 0, 0, 0.1);
+            display: none;
+            flex-direction: column;
+            align-items: flex-start;
+            justify-content: flex-start;
+        }
+        .sidebar li{
+            width: 100%;
+            margin-left: 40px;
+            cursor: pointer;
+        }
+        .sidebar a{
+            width: 100%;
+            color: black;
+        }
+        .sidebar a:hover{
+            color: #00704a;
+        }
+        .menu-button{
+            display: none;
+        }
+        @media(max-width: 800px){
+            .hideOnMobile{
+                display: none;
+            }
+            .menu-button{
+                display: block;
+            }
+        }
+        @media(max-width: 400px){
+            .sidebar{
+                width: 100%;
+            } 
+        }
+
+    </style>
+    <script>
+        function showSidebar(){
+    const sidebar = document.querySelector('.sidebar')
+    sidebar.style.display = 'flex'
+}
+function hideSidebar(){
+    const sidebar = document.querySelector('.sidebar')
+    sidebar.style.display = 'none'
+}
+function showMessage(){
+    alert("Reservation complete! We will contact you soon ^_^!");
+}
+    </script>-->
+    <script src="sampleindex.js"></script>
+    <nav>
+        <ul class="sidebar">
+            <li onclick=hideSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></a></li>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#reservation">Reservation</a></li>
+        </ul>
+        <ul>
+            <li class="menu-button" onclick=showSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a></li>
+            <li class="hideOnMobile"><a href="#home">Home</a></li>
+            <li class="hideOnMobile"><a href="#about">About Us</a></li>
+            <a href="#home"><img src="logoko2.jpg" alt="logo" class="logo"></a>
+            <li class="hideOnMobile"><a href="#menu">Menu</a></li>
+            <li class="hideOnMobile"><a href="#reservation">Reservation</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="landing">
+
+        <div class="slideshow">
+            <div class="slide"></div>
+            <div class="slide"></div>
+            <div class="slide"></div>
+        </div>
+        <div class="landing-overlay"></div>
+        
+        <div class="landing-content">
+            <h1>BAPA at DARA</h1>
+            <p>Experience Authentic Filipino Flavors</p>
+            <a href="#menu" class="cta-button">View Our Menu</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2>About Us</h2>
+        <p>Welcome to BAPA at DARA, where we serve traditional Filipino dishes made with love and the finest ingredients. Our family recipes have been passed down through generations, bringing you the authentic taste of the Philippines in every bite.</p>
+    </section>
+
+    <div class="container">
+        <section id="menu">
+            <h2>Our Menu</h2>
+            
+            <div class="search-box">
+                <input type="text" placeholder="Search for your favorite dish...">
+            </div>
+            
+         <div class="category-buttons">
+                <button>All</button>
+                <button onclick="location.href='#ulam'">Ulam</button>
+                <button onclick="location.href='#rice'">Rice</button>
+                <button onclick="location.href='#sides'">Sides</button>
+                <button onclick="location.href='#drinks'">Drinks</button>
+                <button onclick="location.href='#desserts'">Desserts</button>
+            </div>
+
+            <div class="menu-category" id="ulam">
+                <h3> Ulam (Main Dishes)</h3>
+                
+                <div class="menu-item">
+                    <div>
+                        <h3>Adobo Manok</h3>
+                        <p>Tender chicken simmered in soy sauce, vinegar, and garlic</p>
+                    </div>
+                    <span class="price">₱120</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h3>Adobong Sitaw</h3>
+                        <p>String beans cooked adobo-style with pork</p>
+                    </div>
+                    <span class="price">₱100</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h3>Sinigang na Baboy</h3>
+                        <p>Pork in tamarind broth with fresh vegetables</p>
+                    </div>
+                    <span class="price">₱150</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h3>Adobong Paa ng Manok</h3>
+                        <p>Braised chicken feet in soy and vinegar sauce</p>
+                    </div>
+                    <span class="price">₱90</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h3>Chopsuey</h3>
+                        <p>Mixed vegetables with meat in savory sauce</p>
+                    </div>
+                    <span class="price">₱130</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h3>Tokwa't Baboy</h3>
+                        <p>Fried tofu and pork with soy-vinegar dip</p>
+                    </div>
+                    <span class="price">₱110</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h3>Pininyahang Manok</h3>
+                        <p>Chicken in creamy coconut milk with pineapple</p>
+                    </div>
+                    <span class="price">₱140</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h3>Kare-Kare</h3>
+                        <p>Oxtail and vegetables in thick peanut sauce with bagoong</p>
+                    </div>
+                    <span class="price">₱200</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h3>Bopis</h3>
+                        <p>Spicy minced pork and liver with bell peppers</p>
+                    </div>
+                    <span class="price">₱120</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h3>Pakbet</h3>
+                        <p>Ilocano vegetable medley with bagoong</p>
+                    </div>
+                    <span class="price">₱110</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h3>Adobo</h3>
+                        <p>The classic - pork and chicken cooked our way</p>
+                    </div>
+                    <span class="price">₱140</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h3>Bulalo</h3>
+                        <p>Beef shanks boiled until the marrow falls off</p>
+                    </div>
+                    <span class="price">₱250</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h3>Menudo</h3>
+                        <p>Pork and liver in tomato sauce with potatoes</p>
+                    </div>
+                    <span class="price">₱130</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h3>Kaldereta</h3>
+                        <p>Beef or goat stewed in tomato with peppers</p>
+                    </div>
+                    <span class="price">₱180</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h3>Paksiw</h3>
+                        <p>Fish braised in vinegar and ginger</p>
+                    </div>
+                    <span class="price">₱160</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h3>Sisig</h3>
+                        <p>Chopped pork face sizzling on a hot plate</p>
+                    </div>
+                    <span class="price">₱150</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h3>Bicol Express</h3>
+                        <p>Spicy pork in coconut milk with chilies</p>
+                    </div>
+                    <span class="price">₱145</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h3>Dinuguan</h3>
+                        <p>Pork blood stew with meat and chili</p>
+                    </div>
+                    <span class="price">₱110</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h3>Lechon Kawali</h3>
+                        <p>Crispy deep-fried pork belly</p>
+                    </div>
+                    <span class="price">₱170</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h3>Crispy Pata</h3>
+                        <p>Deep-fried pork leg, crispy outside and tender inside</p>
+                    </div>
+                    <span class="price">₱280</span>
+                </div>
+            </div>
+
+            <div class="menu-category" id="rice">
+                <h3> Rice</h3>
+                
+                <div class="menu-item">
+                    <div>
+                        <h3>Plain Rice</h3>
+                        <p>Steamed white rice, perfect with any ulam</p>
+                    </div>
+                    <span class="price">₱20</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h3>Garlic Rice</h3>
+                        <p>Fried rice with crispy garlic bits</p>
+                    </div>
+                    <span class="price">₱35</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h3>Java Rice</h3>
+                        <p>Yellow rice colored with turmeric</p>
+                    </div>
+                    <span class="price">₱40</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h3>Bagoong Rice</h3>
+                        <p>Fried rice with bagoong (shrimp paste)</p>
+                    </div>
+                    <span class="price">₱45</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h3>Special Fried Rice</h3>
+                        <p>Fried rice with egg, vegetables, and meat</p>
+                    </div>
+                    <span class="price">₱60</span>
+                </div>
+            </div>
+
+            <div class="menu-category" id="sides">
+                <h3> Sides & Appetizers</h3>
+                
+                <div class="menu-item">
+                    <div>
+                        <h3>Pancit Canton</h3>
+                        <p>Stir-fried noodles with vegetables and pork</p>
+                    </div>
+                    <span class="price">₱120</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h3>Lumpiang Shanghai</h3>
+                        <p>Crispy fried spring rolls filled with pork and vegetables</p>
+                    </div>
+                    <span class="price">₱80</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h3>Lumpiang Sariwa</h3>
+                        <p>Fresh spring rolls with vegetables and peanut sauce</p>
+                    </div>
+                    <span class="price">₱90</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h3>Kwek-Kwek</h3>
+                        <p>Deep-fried quail eggs coated in orange batter</p>
+                    </div>
+                    <span class="price">₱60</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h3>Ensaladang Talong</h3>
+                        <p>Grilled eggplant salad with tomatoes and onions</p>
+                    </div>
+                    <span class="price">₱65</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h3>Atchara</h3>
+                        <p>Pickled green papaya relish</p>
+                    </div>
+                    <span class="price">₱40</span>
+                </div>
+            </div>
+
+            
+            <div class="menu-category" id="drinks">
+                <h3> Drinks</h3>
+                
+                <div class="menu-item">
+                    <div>
+                        <h3>Calamansi Juice</h3>
+                        <p>Fresh Philippine lime juice, refreshing and tangy</p>
+                    </div>
+                    <span class="price">₱40</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h3>Buko Juice</h3>
+                        <p>Fresh young coconut water</p>
+                    </div>
+                    <span class="price">₱50</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h3>Sago't Gulaman</h3>
+                        <p>Sweet brown sugar drink with tapioca pearls and gelatin</p>
+                    </div>
+                    <span class="price">₱35</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h3>Mango Shake</h3>
+                        <p>Thick and creamy Philippine mango smoothie</p>
+                    </div>
+                    <span class="price">₱70</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h3>Buko Pandan Shake</h3>
+                        <p>Coconut and pandan flavored shake</p>
+                    </div>
+                    <span class="price">₱75</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h3>Iced Tea</h3>
+                        <p>Sweetened iced tea, Filipino style</p>
+                    </div>
+                    <span class="price">₱30</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h3>Barako Coffee</h3>
+                        <p>Strong Filipino coffee from Batangas</p>
+                    </div>
+                    <span class="price">₱50</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h3>Salabat</h3>
+                        <p>Hot ginger tea with honey</p>
+                    </div>
+                    <span class="price">₱40</span>
+                </div>
+            </div>
+
+           
+            <div class="menu-category" id="desserts">
+                <h3>Desserts</h3>
+                
+                <div class="menu-item">
+                    <div>
+                        <h3>Halo-Halo</h3>
+                        <p>Mixed shaved ice with sweet beans, fruits, and ice cream</p>
+                    </div>
+                    <span class="price">₱95</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h3>Leche Flan</h3>
+                        <p>Rich and creamy caramel custard</p>
+                    </div>
+                    <span class="price">₱80</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h3>Buko Pandan</h3>
+                        <p>Young coconut and pandan jelly in cream</p>
+                    </div>
+                    <span class="price">₱70</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h3>Turon</h3>
+                        <p>Fried banana spring rolls with caramel coating</p>
+                    </div>
+                    <span class="price">₱50</span>
+                </div>
+
+                <div class="menu-item" id="desserts">
+                    <div>
+                        <h3>Bibingka</h3>
+                        <p>Filipino rice cake with salted egg and cheese</p>
+                    </div>
+                    <span class="price">₱60</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h3>Ube Halaya</h3>
+                        <p>Purple yam jam, sweet and creamy</p>
+                    </div>
+                    <span class="price">₱65</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h3>Mais Con Yelo</h3>
+                        <p>Sweet corn with shaved ice and milk</p>
+                    </div>
+                    <span class="price">₱75</span>
+                </div>
+
+                <div class="menu-item">
+                    <div>
+                        <h3>Sapin-Sapin</h3>
+                        <p>Colorful layered rice cake</p>
+                    </div>
+                    <span class="price">₱70</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="specials">
+            <h2>Today's Specials</h2>
+            
+            <div class="menu-item">
+                <div>
+                    <h3>Adobo</h3>
+                    <p>The classic - pork and chicken cooked our way</p>
+                </div>
+                <span class="price">₱140</span>
+            </div>
+
+            <div class="menu-item">
+                <div>
+                    <h3>Bulalo</h3>
+                    <p>Beef shanks boiled until the marrow falls off</p>
+                </div>
+                <span class="price">₱250</span>
+            </div>
+
+            <div class="menu-item">
+                <div>
+                    <h3>Pakbet</h3>
+                    <p>Fresh veggies from the market with shrimp paste</p>
+                </div>
+                <span class="price">₱110</span>
+            </div>
+
+            <div class="menu-item">
+                <div>
+                    <h3>Menudo</h3>
+                    <p>Pork and liver in tomato sauce with potatoes</p>
+                </div>
+                <span class="price">₱130</span>
+            </div>
+
+            <div class="menu-item">
+                <div>
+                    <h3>Kaldereta</h3>
+                    <p>Beef or goat stewed in tomato with peppers</p>
+                </div>
+                <span class="price">₱180</span>
+            </div>
+
+            <div class="menu-item">
+                <div>
+                    <h3>Paksiw</h3>
+                    <p>Fish braised in vinegar and ginger</p>
+                </div>
+                <span class="price">₱160</span>
+            </div>
+
+            <div class="menu-item">
+                <div>
+                    <h3>Sisig</h3>
+                    <p>Chopped pork face sizzling on a hot plate</p>
+                </div>
+                <span class="price">₱150</span>
+            </div>
+
+            <div class="menu-item">
+                <div>
+                    <h3>Pancit Canton</h3>
+                    <p>Stir-fried noodles with vegetables and pork</p>
+                </div>
+                <span class="price">₱120</span>
+            </div>
+        </section>
+
+        <section id="hours">
+            <h2>Opening Hours</h2>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-top: 20px;">
+                <div style="background: #00704a; color: white; padding: 15px; border-radius: 8px; text-align: center;">
+                    <strong>Monday - Friday</strong>
+                    <p>10:00 AM - 9:00 PM</p>
+                </div>
+                <div style="background: #00704a; color: white; padding: 15px; border-radius: 8px; text-align: center;">
+                    <strong>Saturday - Sunday</strong>
+                    <p>9:00 AM - 10:00 PM</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="reservation">
+            <h2>Make a Reservation</h2>
+            <form>
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Email Address" required>
+                <input type="tel" placeholder="Phone Number" required>
+                <input type="date" required>
+                <input type="time" required>
+                <textarea rows="4" placeholder="Special Requests (Optional)"></textarea>
+                <button type="submit" onclick="showMessage()">Reserve Now</button>
+            </form>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 BAPA at DARA. All Rights Reserved.</p>
+        <p>San Isidro, Tarlac City | +6398765432</p>
+    </footer>
+</body>
+</html>
